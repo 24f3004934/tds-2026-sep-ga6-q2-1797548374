@@ -1,0 +1,5 @@
+Automated script instructions:
+1. Access GA6 chart.
+2. Extract exact revenue values for all 12 dates.
+3. Publish JSON object containing assignment ID and values to GitHub.
+4. Submit public GitHub repo permalink.
